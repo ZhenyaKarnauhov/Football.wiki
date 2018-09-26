@@ -15,6 +15,7 @@
 * Создать ресурсы приложения
 * Разработать код в соответствии с требованиями задачи
 * Выполнить тестирование на реальном устройстве
+* Выполнить локализацию на нескольких языках
 
 ***
 # Результаты : 
@@ -25,6 +26,7 @@
 ### Макет горизонтального положения (На русском и английском языке)
 ![](https://github.com/ZhenyaKarnauhov/Football/blob/master/app/horiz-maket-ru.JPG)
 ![](https://github.com/ZhenyaKarnauhov/Football/blob/master/app/horiz-maket-en.JPG)
-### Скриншот с реального устройства
-![](https://github.com/ZhenyaKarnauhov/Football/blob/master/app/screenPhone.jpg)
+### Скриншоты с реального устройства
+![](https://github.com/ZhenyaKarnauhov/Football/blob/master/app/screenVertic.jpg)
+![](https://github.com/ZhenyaKarnauhov/Football/blob/master/app/screenHori.jpg)
 

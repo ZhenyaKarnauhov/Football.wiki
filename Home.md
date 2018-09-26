@@ -19,9 +19,9 @@
 
 ***
 # Результаты : 
-### Интерфейс с использованием ninjamock
-![](https://github.com/ZhenyaKarnauhov/Football/blob/master/app/Page%201.png)
-### Интерфейс с использованием ninjamock (английская версия)
+## Макеты с использованием сервиса ninjamock
+### Вертикальный макет на русском языке и английском языке
+![](https://github.com/ZhenyaKarnauhov/Football/blob/master/app/макет-верт-ру.JPG)
 ![](https://github.com/ZhenyaKarnauhov/Football/blob/master/app/maket.JPG)
 ### Макет горизонтального положения (На русском и английском языке)
 ![](https://github.com/ZhenyaKarnauhov/Football/blob/master/app/horiz-maket-ru.JPG)

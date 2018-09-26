@@ -22,6 +22,9 @@
 ![](https://github.com/ZhenyaKarnauhov/Football/blob/master/app/Page%201.png)
 ### Интерфейс с использованием ninjamock (английская версия)
 ![](https://github.com/ZhenyaKarnauhov/Football/blob/master/app/maket.JPG)
+### Макет горизонтального положения (На русском и английском языке)
+![](https://github.com/ZhenyaKarnauhov/Football/blob/master/app/horiz-maket-ru.JPG)
+![](https://github.com/ZhenyaKarnauhov/Football/blob/master/app/horiz-maket-en.JPG)
 ### Скриншот с реального устройства
 ![](https://github.com/ZhenyaKarnauhov/Football/blob/master/app/screenPhone.jpg)
 
